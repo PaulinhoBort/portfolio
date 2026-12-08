@@ -238,7 +238,13 @@ p {
     #ffc23d 100%
   ); /* O céu: do roxo-noite ao amarelo, como o logo do GTA 6. */
 }
-
+.heroi-texto {
+  max-width: 540px;
+  font-size: clamp(17px, 2vw, 20px);
+  text-align: justify;
+  text-shadow: 0 1px 12px rgba(12, 6, 20, 0.8);
+  margin-bottom: 75px;
+}
 .heroi::before {
   content: ""; /* Todo pseudo-elemento precisa de "content", mesmo vazio. Este é o campo de estrelas. */
   position: absolute; /* Dentro do herói. */
@@ -550,6 +556,7 @@ p {
   border: 1px solid var(--linha);
   border-radius: 20px;
   color: var(--suave);
+  text-align: justify;
   font-size: 21px;
   transition:
     transform 0.3s,
